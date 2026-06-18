@@ -8,8 +8,9 @@
   border: 2px solid;
   cursor: pointer;
   transition: all 0.3s ease;
-  min-height: 100px;
+  min-height: 140px;
   background: white;
+  position: relative;
 }
 
 .student-seat.seat-present {
@@ -34,17 +35,26 @@
   box-shadow: 0 4px 6px rgba(239, 68, 68, 0.2);
 }
 
-.seat-icon {
-  font-size: 1.5rem;
-  font-weight: bold;
+.seat-avatar {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
   margin-bottom: 0.5rem;
 }
 
-.seat-present .seat-icon {
+.seat-status-icon {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.seat-present .seat-status-icon {
   color: #059669;
 }
 
-.seat-absent .seat-icon {
+.seat-absent .seat-status-icon {
   color: #dc2626;
 }
 

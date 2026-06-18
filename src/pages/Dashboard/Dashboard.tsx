@@ -5,12 +5,12 @@ import './Dashboard.css';
 
 export default function Dashboard() {
     const [students, setStudents] = useState([
-        { id: 1, name: 'Ana López', grade: 9.5, isPresent: true },
-        { id: 2, name: 'Carlos Gómez', grade: 8.0, isPresent: false },
-        { id: 3, name: 'María Rodríguez', grade: 10, isPresent: true },
-        { id: 4, name: 'Juandawdawdawdwadawdwad adwwaawwaawwad dawkdbawhjdbahjwbdhjwadhjbawhjdbahjwdbhjawbdhjawbdhjwabhj Pérez', grade: 7.5, isPresent: true },
-        { id: 5, name: 'Sofía Martínez', grade: 9.0, isPresent: false },
-        { id: 6, name: 'Diego Torres', grade: 8.5, isPresent: true },
+        { id: 1, name: 'Ana López', grade: 9.5, isPresent: true, gender: 'female' as const },
+        { id: 2, name: 'Carlos Gómez', grade: 8.0, isPresent: false, gender: 'male' as const },
+        { id: 3, name: 'María Rodríguez', grade: 10, isPresent: true, gender: 'female' as const },
+        { id: 4, name: 'Juan Pérez', grade: 7.5, isPresent: true, gender: 'male' as const },
+        { id: 5, name: 'Sofía Martínez', grade: 9.0, isPresent: false, gender: 'female' as const },
+        { id: 6, name: 'Diego Torres', grade: 8.5, isPresent: true, gender: 'male' as const },
     ]);
 
     const toggleAttendance = (id: number) => {

@@ -75,6 +75,12 @@ import './MiComponente.css';
 // Se coloca aquí solo si no depende del estado de React
 const TEXTO_POR_DEFECTO = "Hola Alumnos";
 
+// 2A- Tipos e interfaces
+interface MiComponenteProps {
+  propiedad1: string;
+  propiedad2: number;
+}
+
 // 3. DECLARACIÓN DEL COMPONENTE (Exportación por defecto)
 export default function MiComponente({ propiedad1, propiedad2 }) {
   

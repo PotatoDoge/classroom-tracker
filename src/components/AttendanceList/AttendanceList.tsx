@@ -1,4 +1,5 @@
 import AttendanceBadge from '../AttendanceBadge/AttendanceBadge';
+import ToggleButton from '../ToggleButton/ToggleButton';
 import './AttendanceList.css';
 
 interface Student {
@@ -6,6 +7,7 @@ interface Student {
   name: string;
   grade: number;
   isPresent: boolean;
+  gender: 'male' | 'female';
 }
 
 interface AttendanceListProps {
@@ -31,13 +33,7 @@ export default function AttendanceList({ students, onToggleAttendance }: Attenda
             <span className="student-name">{student.name}</span>
             <div className="attendance-actions">
               <AttendanceBadge isPresent={student.isPresent} />
-              <button
-                className="btn-toggle-compact"
-                onClick={() => onToggleAttendance(student.id)}
-                title="Cambiar asistencia"
-              >
-                ⟲
-              </button>
+              <ToggleButton onClick={() => onToggleAttendance(student.id)} />
             </div>
           </li>
         ))}

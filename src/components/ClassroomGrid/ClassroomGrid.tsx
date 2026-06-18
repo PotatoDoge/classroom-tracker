@@ -6,6 +6,7 @@ interface Student {
   name: string;
   grade: number;
   isPresent: boolean;
+  gender: 'male' | 'female';
 }
 
 interface ClassroomGridProps {
