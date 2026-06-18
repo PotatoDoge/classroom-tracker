@@ -1,0 +1,63 @@
+.student-seat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  border-radius: 12px;
+  border: 2px solid;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-height: 100px;
+  background: white;
+}
+
+.student-seat.seat-present {
+  border-color: #10b981;
+  background: #d1fae5;
+}
+
+.student-seat.seat-present:hover {
+  background: #a7f3d0;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px rgba(16, 185, 129, 0.2);
+}
+
+.student-seat.seat-absent {
+  border-color: #ef4444;
+  background: #fee2e2;
+}
+
+.student-seat.seat-absent:hover {
+  background: #fecaca;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px rgba(239, 68, 68, 0.2);
+}
+
+.seat-icon {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.seat-present .seat-icon {
+  color: #059669;
+}
+
+.seat-absent .seat-icon {
+  color: #dc2626;
+}
+
+.seat-name {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #1e293b;
+  text-align: center;
+  line-height: 1.2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  word-break: break-word;
+}

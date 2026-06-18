@@ -1,0 +1,52 @@
+.student-card {
+    background: #ffffff;
+    border: 1px solid #f1f5f9;
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.2s ease-in-out; /* Animación suave al pasar el mouse */
+}
+
+.student-card:hover {
+    transform: translateY(-2px); /* Efecto sutil de elevación */
+    border-color: #cbd5e1;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+}
+
+.student-info h3 {
+    margin: 0 0 0.25rem 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.student-info p {
+    margin: 0;
+    font-size: 0.875rem;
+    color: #64748b;
+}
+
+.student-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem; /* Espaciado moderno entre elementos */
+}
+
+.btn-toggle {
+    background-color: #4f46e5; /* Cambiado a un azul índigo muy moderno */
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 0.875rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-toggle:hover {
+    background-color: #4338ca;
+}

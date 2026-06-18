@@ -1,0 +1,8 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: rgb(181, 181, 181); /* Gris azulado muy suave y moderno (Slate 50) */
+  color: #0f172a;            /* Texto principal casi negro elegante (Slate 900) */
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}

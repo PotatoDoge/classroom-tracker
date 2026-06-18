@@ -1,0 +1,18 @@
+.badge {
+    padding: 0.35rem 0.75rem;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.badge-present {
+    background-color: #bbf7d0;
+    color: #15803d;
+}
+
+.badge-absent {
+    background-color: #fecaca;
+    color: #b91c1c;
+}
